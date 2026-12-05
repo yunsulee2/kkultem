@@ -1,0 +1,22 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>오늘의 꿀템 - 쇼츠 상품 모음</title>
+<style>
+body{margin:0;font-family:-apple-system,'Apple SD Gothic Neo','Malgun Gothic',sans-serif;background:#f4f4f6;color:#111}
+header{background:#111;color:#ffe600;padding:22px 16px 14px;text-align:center}
+header h1{margin:0;font-size:24px} header p{margin:6px 0 0;color:#ddd;font-size:13px}
+.disc{background:#fff3cd;color:#5c4400;font-size:13px;padding:10px 14px;text-align:center;font-weight:600}
+.search{padding:12px 14px} .search input{width:100%;box-sizing:border-box;padding:12px;font-size:16px;border:1px solid #ccc;border-radius:10px}
+main{padding:0 14px 40px;max-width:640px;margin:0 auto}
+.card{display:flex;align-items:center;gap:12px;background:#fff;border-radius:14px;padding:10px;margin:10px 0;text-decoration:none;color:inherit;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.card img{width:76px;height:76px;object-fit:cover;border-radius:10px;flex:none}
+.t{flex:1;font-size:15px;line-height:1.35} .no{display:inline-block;background:#ff3b30;color:#fff;border-radius:20px;padding:2px 9px;margin-right:6px;font-size:13px}
+.go{font-size:13px;color:#0073e9;flex:none;font-weight:700}
+</style></head><body>
+<header><h1>오늘의 꿀템</h1><p>쇼츠에서 본 상품번호를 찾아 누르세요</p></header>
+<div class="disc">이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</div>
+<div class="search"><input id="q" inputmode="numeric" placeholder="상품번호 또는 이름 검색"></div>
+<main id="list"></main>
+<script>
+q.oninput=()=>{const v=q.value.trim();document.querySelectorAll('.card').forEach(c=>{c.style.display=(!v||c.id==='n'+v||c.textContent.includes(v))?'':'none'})};
+</script></body></html>
